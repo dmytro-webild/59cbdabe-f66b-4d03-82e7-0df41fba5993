@@ -6,7 +6,7 @@ import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FaqSplitText from '@/components/sections/faq/FaqSplitText';
 import FeatureCardTwentyEight from '@/components/sections/feature/FeatureCardTwentyEight';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
-import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
+import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboardRotatedCarousel';
 import MetricCardTwo from '@/components/sections/metrics/MetricCardTwo';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import SplitAbout from '@/components/sections/about/SplitAbout';
@@ -44,46 +44,20 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroSplitKpi
-      background={{
-        variant: "gradient-bars"}}
+      <HeroBillboardRotatedCarousel
+      background={{ variant: "gradient-bars" }}
       title="Build Your Business Presence"
       description="We craft professional, high-performance websites tailored to scale your digital presence and drive revenue."
-      kpis={[
-        {
-          value: "200+",          label: "Projects Completed"},
-        {
-          value: "95%",          label: "Retention Rate"},
-        {
-          value: "10x",          label: "Traffic Increase"},
-      ]}
-      enableKpiAnimation={true}
       buttons={[
-        {
-          text: "Start Project",          href: "#contact"},
+        { text: "Start Project", href: "#contact" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/businessman-studying-infographics-performance-metrics_482257-122632.jpg"
-      imageAlt="Agency interface"
-      mediaAnimation="slide-up"
-      avatars={[
-        {
-          src: "http://img.b2bpic.net/free-photo/determined-ceo-works-office-analyzing-infographics-setting-business-goals_482257-123120.jpg",          alt: "CEO analyst"},
-        {
-          src: "http://img.b2bpic.net/free-photo/modern-home-office-with-desktop-pc-monitor-displaying-business-analytics_482257-130255.jpg",          alt: "Modern office worker"},
-        {
-          src: "http://img.b2bpic.net/free-photo/empty-medical-cabinet-private-clinic-with-laptop-diagnostics_482257-122738.jpg",          alt: "Diagnostic tech"},
-        {
-          src: "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg",          alt: "Boardroom lead"},
-        {
-          src: "http://img.b2bpic.net/free-photo/laptop-wooden-desk-with-social-media-diagram_1134-64.jpg",          alt: "Data analyst"},
-      ]}
-      avatarText="Trusted by 500+ leaders worldwide"
-      marqueeItems={[
-        { type: "text", text: "SaaS Growth" },
-        { type: "text", text: "E-commerce Scale" },
-        { type: "text", text: "Modern UX/UI" },
-        { type: "text", text: "Cloud Infrastructure" },
-        { type: "text", text: "SEO Mastery" },
+      carouselItems={[
+        { id: "1", imageSrc: "http://img.b2bpic.net/free-photo/businessman-studying-infographics-performance-metrics_482257-122632.jpg", imageAlt: "Metric Analysis" },
+        { id: "2", imageSrc: "http://img.b2bpic.net/free-photo/determined-ceo-works-office-analyzing-infographics-setting-business-goals_482257-123120.jpg", imageAlt: "CEO Goals" },
+        { id: "3", imageSrc: "http://img.b2bpic.net/free-photo/modern-home-office-with-desktop-pc-monitor-displaying-business-analytics_482257-130255.jpg", imageAlt: "Office Work" },
+        { id: "4", imageSrc: "http://img.b2bpic.net/free-photo/empty-medical-cabinet-private-clinic-with-laptop-diagnostics_482257-122738.jpg", imageAlt: "Diagnostic Tech" },
+        { id: "5", imageSrc: "http://img.b2bpic.net/free-photo/luxurious-boardroom-space-within-multinational-company-used-meetings_482257-124520.jpg", imageAlt: "Boardroom" },
+        { id: "6", imageSrc: "http://img.b2bpic.net/free-photo/laptop-wooden-desk-with-social-media-diagram_1134-64.jpg", imageAlt: "Data Analytics" }
       ]}
     />
   </div>
